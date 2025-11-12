@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ordine manuale Angel Eyes Capo</title>
+    <meta
+      name="description"
+      content="Compila il modulo ordine Angel Eyes Capo per kit e fari custom. Ricevi conferma via email e completa il pagamento con bonifico bancario."
+    />
+    <meta property="og:title" content="Ordine Angel Eyes Capo" />
+    <meta
+      property="og:description"
+      content="Invia una richiesta d’ordine manuale per kit fai-da-te e fari angel eyes. Pagamento con bonifico."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.example.com/ordine.html" />
+    <meta property="og:image" content="/assets/img/og-placeholder.jpg" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="ordine">
+    <a class="sr-only" href="#mainContent">Vai al contenuto principale</a>
+    <header class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">Angel Eyes Capo</a>
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="prodotti.html?tipo=KIT&categoria=angel-eyes">Kit Fai-da-te</a>
+          <a href="prodotti.html?tipo=FINITO&categoria=angel-eyes">Prodotti Finiti</a>
+          <div class="dropdown">
+            <button class="dropbtn">Marche</button>
+            <div class="dropdown-content">
+              <a href="prodotti.html?categoria=angel-eyes&marca=Aixam">Aixam</a>
+              <a href="prodotti.html?categoria=angel-eyes&marca=Ligier">Ligier</a>
+              <a href="prodotti.html?categoria=angel-eyes&marca=Casalini">Casalini</a>
+            </div>
+          </div>
+          <a href="faq.html">FAQ</a>
+          <a href="contatti.html">Contatti</a>
+          <a href="ordine.html" class="btn btn-primary">Ordina</a>
+        </nav>
+        <button id="menuBtn" class="menu-btn" aria-label="Apri menù">☰</button>
+      </div>
+    </header>
+
+    <main id="mainContent" class="container">
+      <section>
+        <header>
+          <h1>Modulo ordine manuale</h1>
+          <p class="form-note">
+            Compila tutti i campi per ricevere conferma e dati per il bonifico. I pagamenti vengono gestiti solo
+            tramite IBAN. Valuta una chiamata o chat WhatsApp per chiarimenti prima dell’ordine definitivo.
+          </p>
+        </header>
+
+        <form id="orderForm">
+          <div class="form-row">
+            <label>
+              <span>Nome e cognome *</span>
+              <input type="text" id="orderName" name="nome" required autocomplete="name" />
+            </label>
+            <label>
+              <span>Email *</span>
+              <input type="email" id="orderEmail" name="email" required autocomplete="email" />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span>Telefono *</span>
+              <input type="tel" id="orderPhone" name="telefono" required placeholder="+39 ..." />
+            </label>
+            <label>
+              <span>Indirizzo completo</span>
+              <input type="text" id="orderAddress" name="indirizzo" autocomplete="street-address" />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span>Provincia + CAP</span>
+              <input type="text" id="orderProvince" name="provinciaCap" placeholder="Es. MI 20100" />
+            </label>
+            <label>
+              <span>Tipo prodotto *</span>
+              <select id="orderTipo" name="tipo" required>
+                <option value="KIT">Kit fai-da-te</option>
+                <option value="FINITO">Prodotto finito</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span>Prodotto *</span>
+              <select id="orderProduct" name="prodotto" required>
+                <option value="">Seleziona un prodotto</option>
+              </select>
+            </label>
+            <label>
+              <span id="variantLabel">Variante</span>
+              <select id="orderVariant" name="variante"></select>
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span>Quantità *</span>
+              <input
+                type="number"
+                id="orderQuantity"
+                name="quantita"
+                min="1"
+                value="1"
+                required
+              />
+            </label>
+            <div class="order-summary" aria-live="polite">
+              <p>Totale indicativo:</p>
+              <strong id="orderTotal">€0,00</strong>
+              <p class="form-note">
+                Il totale è calcolato in base al listino attuale. La conferma ufficiale sarà inviata via email.
+              </p>
+            </div>
+          </div>
+          <label>
+            <span>Note aggiuntive</span>
+            <textarea name="note" placeholder="Es. preferenza finitura, invio foto fari attuali, tempi richiesti"></textarea>
+          </label>
+
+          <p class="form-note">
+            Inviando la richiesta, riceverai una mail precompilata da confermare. Salveremo il tuo ordine in locale
+            per riprenderlo in seguito. Per modifiche rapide contattaci su WhatsApp.
+          </p>
+
+          <button type="submit" class="btn btn-primary">Invia richiesta ordine</button>
+        </form>
+
+        <div class="order-result" id="orderConfirmation">
+          <h2>Richiesta inviata!</h2>
+          <p>Numero ordine: <strong data-order-number></strong></p>
+          <p>Totale indicativo: <strong data-order-total></strong></p>
+          <p>
+            Controlla la email appena aperta, verifica i dati e inviala. Dopo conferma riceverai le istruzioni
+            definitive e un riepilogo per effettuare il bonifico.
+          </p>
+          <p>
+            Puoi già consultare la sezione pagamento qui:
+            <a data-payment-link href="pagamento.html" class="btn btn-outline">Vai alla pagina pagamento</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div>
+          <h3>Angel Eyes Capo</h3>
+          <p>Segnaposto: via e contatti da definire. Aggiorna con informazioni reali prima del lancio.</p>
+        </div>
+        <div>
+          <h4>Risorse utili</h4>
+          <ul>
+            <li><a href="pagamento.html">Pagamento via bonifico</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contatti.html">Assistenza</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Policy</h4>
+          <ul>
+            <li><a href="policy-spedizioni.html">Policy spedizioni</a></li>
+            <li><a href="policy-resi.html">Policy resi</a></li>
+            <li><a href="policy-omologazione.html">Policy omologazione</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Social</h4>
+          <div class="footer-social">
+            <a href="#!" aria-label="Instagram (placeholder)">
+              <span class="sr-only">Instagram</span>
+            </a>
+            <a href="#!" aria-label="YouTube (placeholder)">
+              <span class="sr-only">YouTube</span>
+            </a>
+            <a href="#!" aria-label="TikTok (placeholder)">
+              <span class="sr-only">TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="currentYear"></span> Angel Eyes Capo. Contenuti segnaposto.</p>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("currentYear").textContent = new Date().getFullYear();
+    </script>
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>

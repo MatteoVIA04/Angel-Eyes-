@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dettaglio prodotto | Angel Eyes Capo</title>
+    <meta
+      name="description"
+      content="Scopri dettagli, compatibilità e tempi di lavorazione dei kit e fari angel eyes per microcar. Aggiungi all’ordine e richiedi supporto."
+    />
+    <meta property="og:title" content="Prodotto Angel Eyes Capo" />
+    <meta
+      property="og:description"
+      content="Scheda completa di un prodotto angel eyes per microcar. Varianti, disponibilità e contatti rapidi."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.example.com/prodotto.html" />
+    <meta property="og:image" content="/assets/img/og-placeholder.jpg" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="prodotto">
+    <a class="sr-only" href="#mainContent">Vai al contenuto principale</a>
+    <header class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">Angel Eyes Capo</a>
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="prodotti.html?tipo=KIT&categoria=angel-eyes">Kit Fai-da-te</a>
+          <a href="prodotti.html?tipo=FINITO&categoria=angel-eyes">Prodotti Finiti</a>
+          <div class="dropdown">
+            <button class="dropbtn">Marche</button>
+            <div class="dropdown-content">
+              <a href="prodotti.html?categoria=angel-eyes&marca=Aixam">Aixam</a>
+              <a href="prodotti.html?categoria=angel-eyes&marca=Ligier">Ligier</a>
+              <a href="prodotti.html?categoria=angel-eyes&marca=Casalini">Casalini</a>
+            </div>
+          </div>
+          <a href="faq.html">FAQ</a>
+          <a href="contatti.html">Contatti</a>
+          <a href="ordine.html" class="btn btn-primary">Ordina</a>
+        </nav>
+        <button id="menuBtn" class="menu-btn" aria-label="Apri menù">☰</button>
+      </div>
+    </header>
+
+    <main id="mainContent" class="container">
+      <section id="productDetail" aria-live="polite">
+        <div class="empty-state">
+          <h1>Caricamento prodotto</h1>
+          <p>Stiamo recuperando le informazioni. Se non vedi nulla entro pochi secondi, controlla il link.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="relatedTitle">
+        <header>
+          <h2 id="relatedTitle">Prodotti correlati</h2>
+          <p class="form-note">Suggerimenti basati su marca, modello o tag simili.</p>
+        </header>
+        <div class="grid cols-2 related-grid" id="relatedProducts"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div>
+          <h3>Angel Eyes Capo</h3>
+          <p>Segnaposto: laboratorio specializzato in fari custom per microcar.</p>
+        </div>
+        <div>
+          <h4>Servizi</h4>
+          <ul>
+            <li><a href="prodotti.html?tipo=KIT&categoria=angel-eyes">Kit fai-da-te</a></li>
+            <li><a href="prodotti.html?tipo=FINITO&categoria=angel-eyes">Fari completi</a></li>
+            <li><a href="contatti.html">Supporto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Policy</h4>
+          <ul>
+            <li><a href="policy-spedizioni.html">Policy spedizioni</a></li>
+            <li><a href="policy-resi.html">Policy resi</a></li>
+            <li><a href="policy-omologazione.html">Policy omologazione</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Social</h4>
+          <div class="footer-social">
+            <a href="#!" aria-label="Instagram (placeholder)">
+              <span class="sr-only">Instagram</span>
+            </a>
+            <a href="#!" aria-label="YouTube (placeholder)">
+              <span class="sr-only">YouTube</span>
+            </a>
+            <a href="#!" aria-label="TikTok (placeholder)">
+              <span class="sr-only">TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="currentYear"></span> Angel Eyes Capo. Contenuti segnaposto.</p>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("currentYear").textContent = new Date().getFullYear();
+    </script>
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>

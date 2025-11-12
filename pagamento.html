@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pagamento via bonifico | Angel Eyes Capo</title>
+    <meta
+      name="description"
+      content="Istruzioni per completare il pagamento via bonifico bancario per gli ordini Angel Eyes Capo. IBAN visibile ai clienti su richiesta."
+    />
+    <meta property="og:title" content="Pagamento Angel Eyes Capo" />
+    <meta
+      property="og:description"
+      content="Accedi ai dati per il bonifico: IBAN, intestatario e causale personalizzata per il tuo ordine Angel Eyes."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.example.com/pagamento.html" />
+    <meta property="og:image" content="/assets/img/og-placeholder.jpg" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="pagamento">
+    <a class="sr-only" href="#mainContent">Vai al contenuto principale</a>
+    <header class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">Angel Eyes Capo</a>
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="prodotti.html?tipo=KIT&categoria=angel-eyes">Kit Fai-da-te</a>
+          <a href="prodotti.html?tipo=FINITO&categoria=angel-eyes">Prodotti Finiti</a>
+          <div class="dropdown">
+            <button class="dropbtn">Marche</button>
+            <div class="dropdown-content">
+              <a href="prodotti.html?categoria=angel-eyes&marca=Aixam">Aixam</a>
+              <a href="prodotti.html?categoria=angel-eyes&marca=Ligier">Ligier</a>
+              <a href="prodotti.html?categoria=angel-eyes&marca=Casalini">Casalini</a>
+            </div>
+          </div>
+          <a href="faq.html">FAQ</a>
+          <a href="contatti.html">Contatti</a>
+          <a href="ordine.html" class="btn btn-primary">Ordina</a>
+        </nav>
+        <button id="menuBtn" class="menu-btn" aria-label="Apri menù">☰</button>
+      </div>
+    </header>
+
+    <main id="mainContent" class="container">
+      <section>
+        <header>
+          <h1>Pagamento con bonifico bancario</h1>
+          <p class="form-note">
+            I dati sono riservati ai clienti con ordine confermato. Clicca sul pulsante per visualizzare le
+            coordinate bancarie e copia l’IBAN per completare il pagamento.
+          </p>
+        </header>
+
+        <article class="payment-card">
+          <button id="togglePayment" class="btn btn-primary" type="button">Mostra dati pagamento</button>
+          <div class="payment-details" id="paymentDetails">
+            <div>
+              <span>Intestatario:</span>
+              <p id="paymentHolder">Mario Rossi</p>
+            </div>
+            <div>
+              <span>Banca:</span>
+              <p id="paymentBank">Revolut Bank UAB</p>
+            </div>
+            <div>
+              <span>IBAN:</span>
+              <p>
+                <span id="ibanValue">IT00X000000000000000000000</span>
+                <button id="copyIban" class="btn btn-outline" type="button">Copia IBAN</button>
+              </p>
+            </div>
+            <div>
+              <span>Causale consigliata:</span>
+              <p data-payment-order>ORD-YYYY-### - Cognome Cliente</p>
+            </div>
+          </div>
+        </article>
+
+        <p class="form-note">
+          Dopo aver effettuato il bonifico, invia la ricevuta via email o WhatsApp indicando il numero ordine.
+          A lavorazione avviata riceverai aggiornamenti sullo stato e tracking spedizione. I tempi indicati sono
+          da confermare in base al carico di laboratorio.
+        </p>
+
+        <p>
+          <strong>Disclaimer:</strong> I dati riportati sono segnaposto. L’uso improprio è vietato.
+          Aggiorna intestatario, banca e IBAN reali nel file <code>assets/js/app.js</code>. La causale
+          deve includere sempre il numero ordine e il cognome del cliente.
+        </p>
+
+        <p>
+          <a class="btn btn-outline" href="prodotti.html">Torna al catalogo prodotti</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div>
+          <h3>Angel Eyes Capo</h3>
+          <p>Laboratorio angel eyes per microcar. Dati pagamento forniti solo dopo conferma.</p>
+        </div>
+        <div>
+          <h4>Supporto</h4>
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contatti.html">Contatti</a></li>
+            <li><a href="ordine.html">Nuovo ordine</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Policy</h4>
+          <ul>
+            <li><a href="policy-spedizioni.html">Policy spedizioni</a></li>
+            <li><a href="policy-resi.html">Policy resi</a></li>
+            <li><a href="policy-omologazione.html">Policy omologazione</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Social</h4>
+          <div class="footer-social">
+            <a href="#!" aria-label="Instagram (placeholder)">
+              <span class="sr-only">Instagram</span>
+            </a>
+            <a href="#!" aria-label="YouTube (placeholder)">
+              <span class="sr-only">YouTube</span>
+            </a>
+            <a href="#!" aria-label="TikTok (placeholder)">
+              <span class="sr-only">TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="currentYear"></span> Angel Eyes Capo. Contenuti segnaposto.</p>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("currentYear").textContent = new Date().getFullYear();
+    </script>
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>

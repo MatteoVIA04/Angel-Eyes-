@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catalogo Angel Eyes per Microcar | Angel Eyes Capo</title>
+    <meta
+      name="description"
+      content="Scopri tutti i kit fai-da-te e i fari finiti con angel eyes per microcar Aixam, Ligier e Casalini. Filtra per modello, tipo e disponibilità."
+    />
+    <meta property="og:title" content="Catalogo Angel Eyes Capo" />
+    <meta
+      property="og:description"
+      content="Kit e fari finiti con angel eyes per microcar. Filtra per tipo, marca, modello e disponibilità."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.example.com/prodotti.html" />
+    <meta property="og:image" content="/assets/img/og-placeholder.jpg" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="catalogo">
+    <a class="sr-only" href="#mainContent">Vai al contenuto principale</a>
+    <header class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">Angel Eyes Capo</a>
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="prodotti.html?tipo=KIT&categoria=angel-eyes">Kit Fai-da-te</a>
+          <a href="prodotti.html?tipo=FINITO&categoria=angel-eyes">Prodotti Finiti</a>
+          <div class="dropdown">
+            <button class="dropbtn">Marche</button>
+            <div class="dropdown-content">
+              <a href="prodotti.html?categoria=angel-eyes&marca=Aixam">Aixam</a>
+              <a href="prodotti.html?categoria=angel-eyes&marca=Ligier">Ligier</a>
+              <a href="prodotti.html?categoria=angel-eyes&marca=Casalini">Casalini</a>
+            </div>
+          </div>
+          <a href="faq.html">FAQ</a>
+          <a href="contatti.html">Contatti</a>
+          <a href="ordine.html" class="btn btn-primary">Ordina</a>
+        </nav>
+        <button id="menuBtn" class="menu-btn" aria-label="Apri menù">☰</button>
+      </div>
+    </header>
+
+    <main id="mainContent" class="container">
+      <section aria-labelledby="catalogTitle">
+        <header>
+          <h1 id="catalogTitle">Catalogo prodotti Angel Eyes Capo</h1>
+          <p class="form-note">
+            Tutti i prodotti riportano prezzi indicativi e immagini segnaposto. Aggiornare
+            prezzi, foto e disponibilità prima della pubblicazione definitiva.
+          </p>
+        </header>
+
+        <form id="filtersForm" class="filters" aria-label="Filtri catalogo">
+          <div class="row">
+            <label>
+              Ricerca
+              <input
+                type="search"
+                name="search"
+                placeholder="Cerca per nome o descrizione"
+                aria-label="Ricerca prodotto"
+              />
+            </label>
+          </div>
+          <div class="row three">
+            <label>
+              Tipo
+              <select name="tipo">
+                <option value="">Tutti</option>
+                <option value="KIT">Kit fai-da-te</option>
+                <option value="FINITO">Prodotti finiti</option>
+              </select>
+            </label>
+            <label>
+              Categoria
+              <select name="categoria">
+                <option value="">Tutte</option>
+                <option value="angel-eyes">Angel eyes</option>
+              </select>
+            </label>
+            <label>
+              Disponibilità
+              <select name="stock">
+                <option value="">Tutte</option>
+                <option value="in">In stock</option>
+                <option value="out">Non disponibili</option>
+              </select>
+            </label>
+          </div>
+          <div class="row two">
+            <label>
+              Marca
+              <select name="marca">
+                <option value="">Tutte</option>
+              </select>
+            </label>
+            <label>
+              Modello
+              <select name="modello">
+                <option value="">Tutti</option>
+              </select>
+            </label>
+          </div>
+          <div class="row two">
+            <label>
+              Prezzo minimo (€)
+              <input
+                type="number"
+                name="prezzoMin"
+                inputmode="numeric"
+                min="0"
+                step="10"
+                placeholder="es. 150"
+              />
+            </label>
+            <label>
+              Prezzo massimo (€)
+              <input
+                type="number"
+                name="prezzoMax"
+                inputmode="numeric"
+                min="0"
+                step="10"
+                placeholder="es. 600"
+              />
+            </label>
+          </div>
+          <div class="filters-actions">
+            <button type="reset" id="resetFilters" class="btn btn-outline">Azzera filtri</button>
+            <span class="form-note">
+              I filtri si aggiornano in tempo reale. Link da navigazione compilano automaticamente i campi.
+            </span>
+          </div>
+        </form>
+
+        <div class="grid cols-2" id="catalogResults" aria-live="polite"></div>
+        <div class="pagination" id="catalogPagination" aria-label="Paginazione catalogo"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div>
+          <h3>Angel Eyes Capo</h3>
+          <p>Personalizzazione angel eyes e fari custom per microcar. Consulenza su misura.</p>
+        </div>
+        <div>
+          <h4>Supporto</h4>
+          <ul>
+            <li><a href="contatti.html">Contatti</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="pagamento.html">Pagamento</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Policy</h4>
+          <ul>
+            <li><a href="policy-spedizioni.html">Policy spedizioni</a></li>
+            <li><a href="policy-resi.html">Policy resi</a></li>
+            <li><a href="policy-omologazione.html">Policy omologazione</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Social</h4>
+          <div class="footer-social">
+            <a href="#!" aria-label="Instagram (placeholder)">
+              <span class="sr-only">Instagram</span>
+            </a>
+            <a href="#!" aria-label="YouTube (placeholder)">
+              <span class="sr-only">YouTube</span>
+            </a>
+            <a href="#!" aria-label="TikTok (placeholder)">
+              <span class="sr-only">TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="currentYear"></span> Angel Eyes Capo. Contenuti segnaposto.</p>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("currentYear").textContent = new Date().getFullYear();
+    </script>
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>
